@@ -1,0 +1,2 @@
+window.EXAM_DATA=[];
+(async()=>{for(const b of window.EXAM_BATCHES){await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=b.file;s.onload=resolve;s.onerror=reject;document.head.append(s)})}const s=document.createElement('script');s.src='app.js';s.onerror=()=>{document.body.textContent='应用加载失败，请刷新页面。'};document.head.append(s)})().catch(()=>{document.body.textContent='题库加载失败，请刷新页面。'});
